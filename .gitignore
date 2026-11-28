@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.egg-info/
+.coverage
+htmlcov/
+
+# JavaScript
+node_modules/
+dist/
+.vite/
+*.log
+
+# Environment files
+.env
+.env.local
+!.env.example
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
